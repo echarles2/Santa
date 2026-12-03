@@ -2,9 +2,160 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center font-sans ">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start">
-        <p>HELLO</p>
+    <div className="">
+      <main className="flex flex-col w-full md:px-20 gap-2 mb-10">
+        <div className="flex flex-row items-center w-full">
+          <Image
+            src="/sexy_santagirl.gif"
+            alt="sexy"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-auto"
+            unoptimized
+          />
+          <p className="bg-green-700 px-2 text-xl rounded-2xl">
+            Welcome to my list
+          </p>
+          <Image
+            src="/award.gif"
+            alt="award"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-auto ml-auto"
+            unoptimized
+          />
+        </div>
+        <div className="flex flex-row items-center justify-end w-full">
+          <p className="bg-green-700 px-2 text-xl mx-5 md:mx-0 rounded-2xl">
+            Follow the BLUE text boxes to find what I want. if they have a link
+            they will be clickable
+          </p>
+          <Image
+            src="/santa_list.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-auto mr-30"
+            unoptimized
+          />
+        </div>
+        <div className="flex flex-row">
+          <div className="bg-blue-800 flex flex-row items-center self-start rounded-2xl p-2">
+            <Image
+              src="/Babies.jpg"
+              alt="santa"
+              width={500}
+              height={100}
+              className="w-24 md:w-64 h-auto rounded-2xl"
+            />
+            <a
+              href="https://www.amazon.ca/s?k=plastic+babies&crid=10W5X34KG9MQP&sprefix=plastic+bab%2Caps%2C425&ref=nb_sb_noss_2"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2 text-xl mx-5 md:mx-0"
+            >
+              I want small plastic babies(you can click)
+            </a>
+          </div>
+          <Image
+            src="/evil.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="hidden lg:block w-24 md:w-64 h-65 rounded-2xl self-end ml-auto"
+            unoptimized
+          />
+        </div>
+        <div className="flex flex-row justify-center w-full ">
+          <Image
+            src="/bounce.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-30 self-center mr-20"
+            unoptimized
+          />
+          <Image
+            src="/become_him.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-60 self-end"
+            unoptimized
+          />
+          <Image
+            src="/shapeshifter.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-auto self-start"
+            unoptimized
+          />
+        </div>
+        <div className="flex flex-row items-center justify-start rounded-2xl p-2">
+          <p className="bg-green-700 px-2 py-2 text-xl rounded-2xl">
+            WOW this place is kinda scary.
+          </p>
+          <Image
+            src="/blunta.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="w-24 md:w-64 h-auto self-start"
+            unoptimized
+          />
+          <p className="bg-green-700 px-2 py-2 text-xl rounded-2xl">
+            Evil Ass Blunt Santa?!?!
+          </p>
+        </div>
+
+        <div className="bg-blue-800 flex flex-row items-center self-end rounded-2xl p-2">
+          <Image
+            src="/primos.png"
+            alt="santa"
+            width={500}
+            height={100}
+            className="hidden lg:block w-24 md:w-64 h-auto self-start"
+          />
+          <a
+            href="https://grantparkshoppingcentre.com/stores/primos-collectibles"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-2 py-2 text-xl rounded-2xl self-start max-w-sm"
+          >
+            Yes it is me. To complete my quest the you MUST go to a place such
+            as Primos Eats in the Grant Park mall(Or other places you know) and
+            purchase a fascinating drink that you would not find
+            elsewhere.(clickable)
+          </a>
+          <Image
+            src="/blunta.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="hidden lg:block w-24 md:w-64 h-auto self-start"
+            unoptimized
+          />
+          <div className="flex flex-col">
+            <div className=" lg:hidden">
+              <Image
+                src="/blunta.gif"
+                alt="santa"
+                width={500}
+                height={100}
+                className="w-lg md:64 h-auto self-start"
+                unoptimized
+              />
+              <Image
+                src="/primos.png"
+                alt="santa"
+                width={500}
+                height={100}
+                className="w-lg md:64 h-auto"
+              />
+            </div>
+          </div>
+        </div>
       </main>
     </div>
   );

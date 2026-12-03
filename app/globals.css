@@ -19,16 +19,18 @@
   }
 }
 
-body {
-  background: repeating-linear-gradient(
-    -37deg,
-    #c40000 0px,
-    #c40000 70px,
-    #ffffff 40px,
-    #ffffff 150px
+html {
+  background-image: repeating-linear-gradient(
+    45deg,
+    #c40000 0px 91px,
+    #ffffff 91px 182px
   );
+  background-size: 257.386868px 257.386868px;
+  background-repeat: repeat;
+}
 
-  min-height: 100vh;
+body {
+  min-height: 100dvh;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
