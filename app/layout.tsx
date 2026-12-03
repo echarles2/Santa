@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Image from "next/image";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,7 +24,27 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <header className="flex flex-row justify-between items-center gap-6 pt-2">
+        <Image
+          src="/sickflames.gif"
+          alt="Flames"
+          width={500}
+          height={100}
+          unoptimized
+        />
+        <h1 className="bg-amber-300 px-6 py-2 rounded-2xl text-2xl font-bold tracking-widest">
+          ETHANS AWESOME CHRISTMAS SITE
+        </h1>
+        <Image
+          src="/sickflames.gif"
+          alt="Flames"
+          width={500}
+          height={100}
+          unoptimized
+        />
+      </header>
+
+      <body className=" min-h-screen flex flex-col">{children}</body>
     </html>
   );
 }
