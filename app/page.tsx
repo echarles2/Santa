@@ -171,7 +171,126 @@ export default function Home() {
             WHAT THE FUCK IS THAT
           </p>
         </div>
-        <div className="bg-red-800 flex flex-row items-center self-start rounded-2xl p-2">
+        <div className="flex flex-row">
+          <div className="bg-red-800 flex flex-row items-center self-start rounded-2xl p-2">
+            <Image
+              src="/blunta.gif"
+              alt="santa"
+              width={500}
+              height={100}
+              className=" w-24 md:w-64 h-auto self-start"
+              unoptimized
+            />
+            <a
+              href="https://www.leevalley.com/en-ca/shop/tools/supplies/wood/118617-purpleheart-wood-blanks"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2 py-2 text-xl rounded-2xl self-start max-w-sm"
+            >
+              That is what will happen if you dont also go to Lee Valley Tools
+              and purchase Purpleheart Wood Blanks. I will carve one into a sick
+              fucking pipe ok. (Clickable)
+            </a>
+          </div>
+          <Image
+            src="/mistletoe.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="hidden lg:block w-24 md:w-64 h-auto ml-auto mr-30"
+            unoptimized
+          />
+        </div>
+        <Image
+          src="/banner.gif"
+          alt="santa"
+          width={500}
+          height={100}
+          className=" w-auto h-auto"
+          unoptimized
+        />
+        <div className="flex flex-row items-center justify-start rounded-2xl p-2 my-6">
+          <p className="bg-green-700 px-2 py-2 ml-30 text-xl rounded-2xl">
+            Thanks Blunta, now I have learned the meaning of christmas
+          </p>
+          <div className="bg-red-800 flex flex-row items-center ml-auto rounded-2xl p-2">
+            <a
+              href="https://www.leevalley.com/en-ca/shop/tools/supplies/wood/118617-purpleheart-wood-blanks"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2 py-2 text-xl rounded-2xl self-start"
+            >
+              Yeah no problem man, CANDY good too. if you dont wanna drive
+              around and shit. I really am cool with whatever.
+              <br />
+              <br />
+              hey, as a present... scroll down really far if you wanna see some
+              cool sex things. im just fucking cool like that
+            </a>
+            <Image
+              src="/blunta.gif"
+              alt="santa"
+              width={500}
+              height={100}
+              className=" w-24 md:w-64 h-auto self-start"
+              unoptimized
+            />
+          </div>
+        </div>
+        <div className="flex flex-col md:flex-row flex-wrap: wrap justify-center items-center mt-500">
+          <Image
+            src="/boobs.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-64 h-auto "
+            unoptimized
+          />
+          <Image
+            src="/boop.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-64 h-auto "
+            unoptimized
+          />
+          <Image
+            src="/buff_mistletoe.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-64 h-auto "
+            unoptimized
+          />
+          <Image
+            src="/sexy_spin.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-64 h-auto "
+            unoptimized
+          />
+          <Image
+            src="/santa_strip.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-64 h-auto "
+            unoptimized
+          />
+          <Image
+            src="/blowie.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-64 h-auto"
+            unoptimized
+          />
+        </div>
+        <div className="bg-green-700 flex flex-row items-center self-center rounded-2xl p-2">
+          <p className="px-2 py-2 text-xl rounded-2xl text-center max-w-sm">
+            YAH HAH HAH MERRY BLUNTMAS
+          </p>
           <Image
             src="/blunta.gif"
             alt="santa"
@@ -180,16 +299,6 @@ export default function Home() {
             className=" w-24 md:w-64 h-auto self-start"
             unoptimized
           />
-          <a
-            href="https://www.leevalley.com/en-ca/shop/tools/supplies/wood/118617-purpleheart-wood-blanks"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-2 py-2 text-xl rounded-2xl self-start max-w-sm"
-          >
-            That is what will happen if you dont also go to Lee Valley Tools and
-            purchase Purpleheart Wood Blanks. I will carve one into a sick
-            fucking pipe ok. (Clickable)
-          </a>
         </div>
       </main>
     </div>
