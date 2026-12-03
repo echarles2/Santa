@@ -27,7 +27,7 @@ export default function Home() {
         </div>
         <div className="flex flex-row items-center justify-end w-full">
           <p className="bg-green-700 px-2 text-xl mx-5 md:mx-0 rounded-2xl">
-            Follow the BLUE text boxes to find what I want. if they have a link
+            Follow the RED text boxes to find what I want. if they have a link
             they will be clickable
           </p>
           <Image
@@ -40,7 +40,7 @@ export default function Home() {
           />
         </div>
         <div className="flex flex-row">
-          <div className="bg-blue-800 flex flex-row items-center self-start rounded-2xl p-2">
+          <div className="bg-red-800 flex flex-row items-center self-start rounded-2xl p-2">
             <Image
               src="/Babies.jpg"
               alt="santa"
@@ -109,7 +109,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="bg-blue-800 flex flex-row items-center self-end rounded-2xl p-2">
+        <div className="bg-red-800 flex flex-row items-center self-end rounded-2xl p-2">
           <Image
             src="/primos.png"
             alt="santa"
@@ -155,6 +155,41 @@ export default function Home() {
               />
             </div>
           </div>
+        </div>
+        <div className="flex flex-1 justify-center">
+          <Image
+            src="/super_evil.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className="w-full md:w-full h-60 self-end"
+            unoptimized
+          />
+        </div>
+        <div className="flex flex-row items-center justify-center rounded-2xl p-2 my-6">
+          <p className="bg-green-700 px-2 py-2 ml-30 text-xl rounded-2xl">
+            WHAT THE FUCK IS THAT
+          </p>
+        </div>
+        <div className="bg-red-800 flex flex-row items-center self-start rounded-2xl p-2">
+          <Image
+            src="/blunta.gif"
+            alt="santa"
+            width={500}
+            height={100}
+            className=" w-24 md:w-64 h-auto self-start"
+            unoptimized
+          />
+          <a
+            href="https://www.leevalley.com/en-ca/shop/tools/supplies/wood/118617-purpleheart-wood-blanks"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-2 py-2 text-xl rounded-2xl self-start max-w-sm"
+          >
+            That is what will happen if you dont also go to Lee Valley Tools and
+            purchase Purpleheart Wood Blanks. I will carve one into a sick
+            fucking pipe ok. (Clickable)
+          </a>
         </div>
       </main>
     </div>
